@@ -104,7 +104,7 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 <details>
 <summary><h3> BGP </h3></summary>
 
- The aim for this section is to showcase configuration and verification of BGP topics.  High level, theoretical knowledge on the BGP routing protocol can be found [here](https://chatgpt.com/s/t_69334e6c6b088191be55726e1324b728). 
+ The aim for this section is to showcase configuration and verification of BGP topics.  High level, theoretical knowledge on the BGP routing protocol can be found [here](https://chatgpt.com/s/t_6b3190edcb6c81919586d3fa9feb45b6). 
  <br> 
 
  ### BGP Configuration Commands:
