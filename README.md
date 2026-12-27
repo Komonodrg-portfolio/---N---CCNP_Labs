@@ -154,7 +154,27 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 
 <p float="center">
   <img src="images/BGP-Routes-GH.png" width="1000" /><br>
-  <details>
+
+### Requirements: 
+
+1) Establish BGP neighbor peering between R1 and R2
+2) Advertise connected LAN segments between R1 to R2
+3) Advertise non-connected LAN segments between R1 and R2
+4) Verify BGP neighbor adjacency and routing tables on R1 and R
+   - show ip bgp summary
+   - show ip bgp neighbors
+   - show ip bgp
+   - show ip route
+
+### Verification: 
+
+### Configurations:
+
+## LAB 2: BGP Route Propagation
+
+
+ 
+ <details>
  <summary><h3>1) EIGRP Multi-AS</h3></summary>
 
 ## Topology:
