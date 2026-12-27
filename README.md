@@ -104,7 +104,7 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 <details>
 <summary><h3> BGP </h3></summary>
 
- The aim for this section is to showcase configuration and verification of BGP topics.  High level, theoretcial knowledge on the BGP routing protocol can be found [here](https://chatgpt.com/s/t_69334e6c6b088191be55726e1324b728). 
+ The aim for this section is to showcase configuration and verification of BGP topics.  High level, theoretical knowledge on the BGP routing protocol can be found [here](https://chatgpt.com/s/t_69334e6c6b088191be55726e1324b728). 
  <br> 
 
  ### BGP Configuration Commands:
@@ -147,13 +147,20 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 | `clear ip bgp 10.0.12.2 soft in` | Perform a soft inbound BGP refresh |
 | `clear ip bgp 10.0.12.2 soft out` | Reprocess outbound BGP advertisements |
 | `clear ip bgp *` | Reset all BGP neighbor sessions |
+
+<h3>LAB 1: BGP Route Propagation</h3>
+
+## Topology:
+
+<p float="center">
+  <img src="images/BGP-Routes-GH.png" width="1000" /><br>
   <details>
  <summary><h3>1) EIGRP Multi-AS</h3></summary>
 
 ## Topology:
 
 <p float="center">
-  <img src="images/eigrp multi-as.png" width="1000" /><br>
+  <img src="images/BGP-Routes-GH.png" width="1000" /><br>
 
  ## Requirements:
 
@@ -174,7 +181,8 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
  </details>
 
 </details>  
-
+<details>
+<summary><h3> Lab 1: BGP Route Propagation </h3></summary>
 ===================================
 <details>
 <summary><h3> EIGRP </h3></summary>
