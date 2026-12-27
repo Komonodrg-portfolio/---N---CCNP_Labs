@@ -102,6 +102,81 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 ## 🧪 LABS
 
 <details>
+<summary><h3> BGP </h3></summary>
+
+ The aim for this section is to showcase configuration and verification of BGP topics.  High level, theoretcial knowledge on the BGP routing protocol can be found [here](https://chatgpt.com/s/t_69334e6c6b088191be55726e1324b728). 
+ <br> 
+
+ ### BGP Configuration Commands:
+
+| Commands | Summary |
+|------------|--------------------------------------|
+| `router bgp 65001` | Enable BGP and enter BGP configuration mode for AS 65001 |
+| `bgp router-id 1.1.1.1` | Manually configure the BGP router ID |
+| `neighbor 10.0.12.2 remote-as 65002` | Configure an external BGP (eBGP) neighbor |
+| `neighbor 10.0.12.2 remote-as 65001` | Configure an internal BGP (iBGP) neighbor |
+| `network 192.168.1.0 mask 255.255.255.0` | Advertise a network with an exact match in the routing table |
+| `neighbor 10.0.12.2 description R2` | Configure a description for the BGP neighbor |
+| `neighbor 10.0.12.2 next-hop-self` | Set the local router as the next hop for routes advertised to the neighbor |
+| `neighbor 10.0.12.2 update-source Loopback0` | Use the loopback interface as the source of the BGP session |
+| `neighbor 10.0.12.2 shutdown` | Administratively disable the BGP neighbor |
+| `no neighbor 10.0.12.2 shutdown` | Administratively enable the BGP neighbor |
+| `neighbor 10.0.12.2 timers 30 90` | Configure BGP keepalive and hold timers |
+| `address-family ipv4 unicast` | Enter IPv4 unicast address-family configuration mode |
+| `neighbor 10.0.12.2 activate` | Activate the neighbor under the address family |
+| `exit-address-family` | Exit address-family configuration mode |
+
+### BGP Verification and Troubleshooting Commands:
+
+| Commands | Summary |
+|------------|--------------------------------------|
+| `show ip bgp summary` | Show BGP neighbors, session states, uptime, and received prefix counts |
+| `show ip bgp neighbors` | Show detailed BGP neighbor and session information |
+| `show ip bgp neighbors 10.0.12.2` | Show detailed information for a specific BGP neighbor |
+| `show ip bgp` | Show the BGP routing table and available paths |
+| `show ip bgp 192.168.1.0` | Show detailed BGP routing information for a specific prefix |
+| `show ip bgp neighbors 10.0.12.2 advertised-routes` | Show routes advertised to a specific BGP neighbor |
+| `show ip bgp neighbors 10.0.12.2 routes` | Show accepted BGP routes learned from a specific neighbor |
+| `show ip route bgp` | Show BGP routes installed in the IP routing table |
+| `show ip route 10.0.12.2` | Verify routing reachability to the BGP neighbor |
+| `show ip protocols` | Show configured routing protocols and associated settings |
+| `show ip interface brief` | Verify interface IP addresses and operational status |
+| `show running-config \| section router bgp` | Display the current BGP configuration |
+| `show tcp brief` | Verify TCP connections, including BGP sessions on TCP port 179 |
+| `clear ip bgp 10.0.12.2` | Reset a specific BGP neighbor session |
+| `clear ip bgp 10.0.12.2 soft in` | Perform a soft inbound BGP refresh |
+| `clear ip bgp 10.0.12.2 soft out` | Reprocess outbound BGP advertisements |
+| `clear ip bgp *` | Reset all BGP neighbor sessions |
+  <details>
+ <summary><h3>1) EIGRP Multi-AS</h3></summary>
+
+## Topology:
+
+<p float="center">
+  <img src="images/eigrp multi-as.png" width="1000" /><br>
+
+ ## Requirements:
+
+1) Enable EIGRP globally on all routers
+
+2) Configure router id manually on all routers.
+3) Advertise LAN segments, WAN connected subnets and loopbacks
+4) Enable passive interface for LAN segments and loopbacks
+5) Do not redistribute routes between AS 100 and AS 200
+6) Verify EIGRP neighbor adjacenty and routing tables
+   - show ip eigrp neighbors
+   - show ip route eigrp
+   - show ip route (R4)
+7) Redistribute eigrp (as number) for advertising between EIGRP AS's 
+ 
+ 
+
+ </details>
+
+</details>  
+
+===================================
+<details>
 <summary><h3> EIGRP </h3></summary>
 
  The aim for this section is to showcase configuration and verification of EIGRP topics.  High level, theoretcial knowledge on the EIGRP routing protocol can be found [here](https://chatgpt.com/s/t_69334e6c6b088191be55726e1324b728). 
