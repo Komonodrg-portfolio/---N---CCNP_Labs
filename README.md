@@ -222,6 +222,26 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 
 ### Configurations:
 
+## LAB 4: BGP Weight Attribute
+
+### Topology:
+
+<p float="center">
+  <img src="images/BGP-Weight-Attribute-GH.png" width="1000" /><br>
+
+### Requirements: 
+
+1) Verify packet forwarding from R1 is via R2 since it has a lower router ID than R3
+2) Configure weight 200 with neighbor command on R1 to prefer 
+3) Configure weight 300 with a route map on R4 to prefer R3 reverse path to LAN-1
+4) Verify BGP forwarding path selection on R1 and R4 betweeen LAN-1 and LAN-2
+   - traceroute 172.16.2.1
+   - show ip bgp  
+   - show ip bgp 172.16.2.0
+
+### Verification: 
+
+### Configurations:
  
  <details>
  <summary><h3>1) EIGRP Multi-AS</h3></summary>
