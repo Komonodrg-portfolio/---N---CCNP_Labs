@@ -170,7 +170,8 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 
 ### Configurations:
 
-## LAB 2: BGP Route Propagation
+
+## LAB 2: BGP Disable Connected Check
 
 ### Topology:
 
@@ -194,6 +195,28 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
    - show ip bgp neighbors 192.168.255.2
    - show ip bgp
    - show ip route
+
+### Verification: 
+
+### Configurations:
+
+## LAB 3: BGP Multihop
+
+### Topology:
+
+<p float="center">
+  <img src="images/BGP-Multihop-GH.png" width="1000" /><br>
+
+### Requirements: 
+
+1) Configure BGP peering from R1 to R3 with ebgp multihop
+2) Enable source peering between loopback interfaces of R1 and R3
+3) Advertise conneced LAN and WAN subnets between R1 and R3
+4) Verify BGP neighbor adjacency, ebgp multihop, and routing tables.
+   - show ip bgp summary
+   - show ip bgp neighbors 
+   - show ip bgp
+   - ping
 
 ### Verification: 
 
