@@ -172,6 +172,32 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 
 ## LAB 2: BGP Route Propagation
 
+### Topology:
+
+<p float="center">
+  <img src="images/BGP-Disable-Connected-Check-GH.png" width="1000" /><br>
+
+### Requirements: 
+
+1) Configure BGP peering from R1 to R2
+2) Advertise connected subnets and loopback interface between R1 to R2
+3) Enable disasble-connected-check on R1
+4) Configure update-source loopback on R1
+5) Configure a static route on R1 to loopback interface on R2
+6) Configure BGP peering from R2 to R1
+7) Advertise connected subnets and loopback interface between R2 to R1
+8) Enable disasble-connected-check on R2
+9) Configure update-source loopback on R2
+10) Configure a static route on R2 to loopback interface on R1
+11) Verify BGP neighbor adjacency and routing tables on R1 and R2
+   - show ip bgp summary
+   - show ip bgp neighbors 192.168.255.2
+   - show ip bgp
+   - show ip route
+
+### Verification: 
+
+### Configurations:
 
  
  <details>
