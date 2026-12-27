@@ -148,9 +148,9 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 | `clear ip bgp 10.0.12.2 soft out` | Reprocess outbound BGP advertisements |
 | `clear ip bgp *` | Reset all BGP neighbor sessions |
 
-<h3>LAB 1: BGP Route Propagation</h3>
+## LAB 1: BGP Route Propagation
 
-## Topology:
+### Topology:
 
 <p float="center">
   <img src="images/BGP-Routes-GH.png" width="1000" /><br>
