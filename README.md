@@ -247,6 +247,83 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 
 <details>
 <summary><h3> OSPF </h3></summary>
+
+The aim for this lab is to showcase configuration and OSPF verification.  Theoretcial knowledge on the OSPF routing protocol can be found [here](https://chatgpt.com/s/t_6b32ab3d972c81919ae1a00ca487170a). 
+  
+### OSPF Configuration Commands:
+
+| Commands | Summary |
+|------------|--------------------------------------|
+| `router ospf 1` | Enable OSPF and enter configuration mode for process ID 1 |
+| `router-id 1.1.1.1` | Manually configure the OSPF router ID |
+| `network 10.0.12.0 0.0.0.3 area 0` | Enable OSPF on matching interfaces in Area 0 |
+| `network 192.168.1.0 0.0.0.255 area 1` | Enable OSPF on matching interfaces in Area 1 |
+| `passive-interface GigabitEthernet0/0` | Advertise the connected network without forming OSPF neighbors on the interface |
+| `passive-interface default` | Configure all OSPF interfaces as passive by default |
+| `no passive-interface GigabitEthernet0/1` | Allow OSPF neighbor formation on the specified interface |
+| `default-information originate` | Advertise a default route into OSPF when one exists in the routing table |
+| `default-information originate always` | Advertise a default route regardless of its presence in the routing table |
+| `auto-cost reference-bandwidth 100000` | Set the OSPF reference bandwidth to 100,000 Mbps |
+| `distance ospf intra-area 110 inter-area 110 external 110` | Configure administrative distances for OSPF route types |
+| `area 1 stub` | Configure Area 1 as a stub area |
+| `area 1 stub no-summary` | Configure Area 1 as a totally stubby area on the ABR |
+| `area 1 nssa` | Configure Area 1 as a Not-So-Stubby Area (NSSA) |
+| `area 1 nssa no-summary` | Configure Area 1 as a totally NSSA on the ABR |
+| `area 1 range 192.168.0.0 255.255.252.0` | Summarize inter-area routes on an ABR |
+| `summary-address 172.16.0.0 255.255.0.0` | Summarize redistributed external routes on an ASBR |
+| `redistribute static subnets` | Redistribute static routes into OSPF |
+| `redistribute connected subnets` | Redistribute connected routes into OSPF |
+| `redistribute eigrp 100 subnets` | Redistribute EIGRP routes into OSPF |
+| `area 1 virtual-link 2.2.2.2` | Configure a virtual link through Area 1 to the specified ABR |
+| `ip ospf 1 area 0` | Enable OSPF process 1 on an interface in Area 0 |
+| `ip ospf cost 10` | Manually configure the OSPF interface cost |
+| `ip ospf priority 255` | Configure the highest DR/BDR election priority |
+| `ip ospf priority 0` | Prevent the interface from participating in DR/BDR elections |
+| `ip ospf network point-to-point` | Configure the OSPF network type as point-to-point |
+| `ip ospf network broadcast` | Configure the OSPF network type as broadcast |
+| `ip ospf network non-broadcast` | Configure the OSPF network type as NBMA |
+| `ip ospf network point-to-multipoint` | Configure the OSPF network type as point-to-multipoint |
+| `ip ospf hello-interval 10` | Configure the OSPF Hello interval to 10 seconds |
+| `ip ospf dead-interval 40` | Configure the OSPF Dead interval to 40 seconds |
+| `ip ospf authentication message-digest` | Enable MD5 authentication on the OSPF interface |
+| `ip ospf message-digest-key 1 md5 <key>` | Configure the OSPF MD5 authentication key |
+
+### OSPF Verification and Troubleshooting Commands:
+
+| Commands | Summary |
+|------------|--------------------------------------|
+| `show ip ospf` | Show OSPF process information, router ID, areas, and SPF statistics |
+| `show ip ospf 1` | Show detailed information for OSPF process 1 |
+| `show ip ospf neighbor` | Show OSPF neighbors, adjacency states, priorities, and dead timers |
+| `show ip ospf neighbor detail` | Show detailed OSPF neighbor and adjacency information |
+| `show ip ospf interface` | Show OSPF-enabled interfaces and associated parameters |
+| `show ip ospf interface brief` | Show a summary of OSPF interfaces, areas, costs, and neighbor counts |
+| `show ip ospf interface GigabitEthernet0/1` | Show detailed OSPF information for a specific interface |
+| `show ip ospf database` | Show the OSPF Link-State Database (LSDB) |
+| `show ip ospf database router` | Show Type 1 Router LSAs |
+| `show ip ospf database network` | Show Type 2 Network LSAs |
+| `show ip ospf database summary` | Show Type 3 Summary LSAs |
+| `show ip ospf database asbr-summary` | Show Type 4 ASBR Summary LSAs |
+| `show ip ospf database external` | Show Type 5 External LSAs |
+| `show ip ospf database nssa-external` | Show Type 7 NSSA External LSAs |
+| `show ip ospf database router 1.1.1.1` | Show the Router LSA for a specific OSPF router |
+| `show ip ospf border-routers` | Show internal OSPF routing information to ABRs and ASBRs |
+| `show ip ospf virtual-links` | Show OSPF virtual link status and parameters |
+| `show ip route ospf` | Show OSPF routes installed in the IP routing table |
+| `show ip route 192.168.1.0` | Show routing information for a specific destination network |
+| `show ip protocols` | Show configured routing protocols, networks, and redistribution settings |
+| `show ip interface brief` | Verify interface IP addresses and operational status |
+| `show running-config \| section router ospf` | Display the current OSPF process configuration |
+| `show running-config interface GigabitEthernet0/1` | Display interface configuration and OSPF settings |
+| `show ip ospf traffic` | Show OSPF packet statistics (platform dependent) |
+| `debug ip ospf adj` | Troubleshoot OSPF adjacency formation |
+| `debug ip ospf hello` | Monitor OSPF Hello packet activity |
+| `debug ip ospf events` | Monitor OSPF protocol events |
+| `debug ip ospf packet` | Monitor OSPF packet activity |
+| `debug ip ospf spf` | Monitor OSPF SPF calculations |
+| `undebug all` | Disable all active debugging |
+| `clear ip ospf process` | Restart OSPF processes and rebuild adjacencies |
+| `clear ip ospf 1 process` | Restart OSPF process 1 |
 </details>
 
  <summary><h3>1) EIGRP Multi-AS</h3></summary>
