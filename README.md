@@ -332,18 +332,6 @@ The aim for this lab is to showcase configuration and OSPF verification.  Theore
 <p float="center">
   <img src="images/OSFP-Multi-Area-GH.png" width="1000" /><br>
 
-### Requirements:
-
- 
-</details>
-
- <summary><h3>1) EIGRP Multi-AS</h3></summary>
-
-### Topology:
-
-<p float="center">
-  <img src="images/BGP-Routes-GH.png" width="1000" /><br>
-
  ### Requirements:
 
 1) Enable OSPF on all R1, R2, R3, INET-1 interfaces with interface method
@@ -633,6 +621,9 @@ interface Ethernet0/3
 !
 ```
 </details>
+
+<details>
+ <summary><h3>1) EIGRP Multi-AS</h3></summary>
 
 1) Enable EIGRP globally on all routers
 
