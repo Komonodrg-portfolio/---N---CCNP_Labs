@@ -245,6 +245,10 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
  
  </details>
 
+<details>
+<summary><h3> OSPF </h3></summary>
+</details>
+
  <summary><h3>1) EIGRP Multi-AS</h3></summary>
 
 ## Topology:
