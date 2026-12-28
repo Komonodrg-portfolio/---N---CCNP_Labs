@@ -330,7 +330,7 @@ The aim for this lab is to showcase configuration and OSPF verification.  Theore
 ### Topology:
 
 <p float="center">
-  <img src="images/OSPF-Multi-Area-GH.png" width="1000" /><br>
+  <img src="images/OSFP-Multi-Area-GH.png" width="1000" /><br>
 
 ### Requirements:
 
