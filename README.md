@@ -243,9 +243,8 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 
 ### Configurations:
  
- <details>
+ </details>
 
-  </details>
  <summary><h3>1) EIGRP Multi-AS</h3></summary>
 
 ## Topology:
