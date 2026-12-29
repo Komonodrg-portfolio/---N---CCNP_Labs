@@ -620,6 +620,18 @@ interface Ethernet0/3
  no shut
 !
 ```
+## LAB 2: OSPF Reference Bandwidth
+
+### Topology:
+
+<p float="center">
+  <img src="images/OSFP-Reference-Bandwidth-GH.png" width="1000" /><br>
+
+ ### Requirements:
+ 1) Reduce bandwidth on R1
+ ### Verification:
+ ### Configurations:
+ 
 </details>
 
 <details>
