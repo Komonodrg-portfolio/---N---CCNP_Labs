@@ -727,6 +727,24 @@ interface Ethernet0/3
       
  ### Verification:
  ### Configurations:
+
+ ## LAB 7: Virtual Link 
+
+### Topology:
+
+<p float="center">
+  <img src="images/OSPF-Virtual-Link-GH.png" width="1000" /><br>
+
+ ### Requirements:
+ 1) Configure an OSPF virtual linik between R2 and R3
+ 2) Verify OSPF adjacency, virtual link, and routing tables
+    - show ip ospf virtual-links
+    - show ip ospf neighbor
+    - show ip route ospf
+      
+ ### Verification:
+ ### Configurations:
+ 
  
 </details>
 
