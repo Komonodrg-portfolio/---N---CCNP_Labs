@@ -628,7 +628,39 @@ interface Ethernet0/3
   <img src="images/OSPF-Reference-Bandwidth-GH.png" width="1000" /><br>
 
  ### Requirements:
- 1) Reduce bandwidth on R1
+ 1) Reduce bandwidth on R1-DC-1 link and R2-R3 link
+ 2) Enable OSPF on all reouter interfaces with global method
+ 3) Configure router-id manually on all routers
+ 4) Configure all loopback interfaces as passive
+ 5) Configure OSPF reference bandwidth of 100 for routing domain
+ 6) Verify lab configuration and OSPF routing tables
+    - show ip ospf
+    - show ip ospf interface (R1, R2)
+    - show ip route (R1)
+    - show ip route ospf (R1)
+      
+ ### Verification:
+ ### Configurations:
+
+ ## LAB 3: OSPF Route Summarization 
+
+### Topology:
+
+<p float="center">
+  <img src="images/OSPF-Route-Summary-GH.png" width="1000" /><br>
+
+ ### Requirements:
+ 1) Simulate LAN segments with Loopback interfaces on R1 and R5
+ 2) Configure OSPF point-to-point network type on all Loopbacks
+ 3) Configure router-id manually on all routers based on addressing shown
+ 4) Enable passive interfaces on all LAN segments and Loopbacks
+ 5) Advertise LAN/WAN connected subnets and loopbacks with global method
+ 6) Summarize all LAN subnets connected to R1 into OSPF routing domain
+ 7) Summarize all LAN subnets connected to R5 into OSPF routing domain
+ 8) Verify OSPF route summarization on R2, R3, R4
+    - show ip ospf
+    - show ip ospf database (R3)
+      
  ### Verification:
  ### Configurations:
  
