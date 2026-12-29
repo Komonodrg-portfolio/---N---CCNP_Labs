@@ -705,6 +705,28 @@ interface Ethernet0/3
       
  ### Verification:
  ### Configurations:
+
+ ## LAB 6: OSPF Area Types 
+
+### Topology:
+
+<p float="center">
+  <img src="images/OSPF-Area-Types-GH.png" width="1000" /><br>
+
+ ### Requirements:
+ 1) Configure all routers with OSPF global method
+ 2) Configure Area 3 as a Stub network
+ 3) Configure Area 1 as a Normal network
+ 4) Configure backbone Area between ABR-2 an ABR-1
+ 5) Configure Area 100 as Not-So-Stubby area (NSSA)
+ 6) Configure Area 2 as a Totally Stubby area
+ 7) Advertise LAN/WAN connected subnets and loopbacks within OSPF
+ 8) Configure EXT with EIGRP subnets to OSPF routing domain
+ 9) Redistribute EIGRP subnets to OSPF routing domain
+ 10) Verify OSPF adjacencies, area type, and routing tables
+      
+ ### Verification:
+ ### Configurations:
  
 </details>
 
