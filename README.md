@@ -663,6 +663,27 @@ interface Ethernet0/3
       
  ### Verification:
  ### Configurations:
+
+ ## LAB 4: OSPF Network Type 
+
+### Topology:
+
+<p float="center">
+  <img src="images/OSPF-Network-Type-GH.png" width="1000" /><br>
+
+ ### Requirements:
+ 1) Configure OSPF point-to-point network type on all router interfaces except loopbacks
+ 2) Configure OSPF hello timer as 1 second and dead timer to 4 seconds on all router interfaces
+ 3) Verify OSPF neighbor adjacency, operatoin network type, and routing tables from SW-1 and R4
+    - show ip ospf neighbor
+    - show ip ospf interface brief
+    - show ip ospf interface
+    - sh ip route ospf
+
+* OSPF adds a cost of loopback interface (1) to cumulaitve cost metric of route
+      
+ ### Verification:
+ ### Configurations:
  
 </details>
 
