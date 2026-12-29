@@ -345,7 +345,7 @@ The aim for this lab is to showcase configuration and OSPF verification.  Theore
  - show ip protocols (R1)
  - show ip ospf interface (R1, INET-1, Remote-1)
  - ping (LAN-2, ISP, Remote-1)
-
+<details>
 ### Verification:
 
 Will take a look at OSPF learned networks and checks only from INET-1 perspective here & verify Pings - proving connectivity... all other verification checks from lab requirements successful ✔️.
@@ -353,6 +353,7 @@ Will take a look at OSPF learned networks and checks only from INET-1 perspectiv
 <p float="center">
   <img src="images/1.OSPFv2-1.png" width="500" />
   <img src="images/1.OSPFv2-2.png" width="500" />
+</details>
 
 ### Configurations:
 
