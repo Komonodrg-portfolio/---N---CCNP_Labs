@@ -684,6 +684,27 @@ interface Ethernet0/3
       
  ### Verification:
  ### Configurations:
+
+  ## LAB 5: OSPF Designated Router 
+
+### Topology:
+
+<p float="center">
+  <img src="images/OSPF-Designated-Router-GH.png" width="1000" /><br>
+
+ ### Requirements:
+ 1) Verify the current degsignated rotuer assigned for network
+ 2) Assign e0/0-4 on SW-1 to VLAN 10
+ 3) Modify OSPF priority value to 100 on R1 interface Fa0/0
+    - show vlan brief
+    - show ip ospf neighbor
+    - show ip ospf interface
+    - show ip route ospf
+
+* Clear ip ospf process to enable new designated router election
+      
+ ### Verification:
+ ### Configurations:
  
 </details>
 
