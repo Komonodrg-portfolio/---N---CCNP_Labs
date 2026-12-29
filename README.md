@@ -690,7 +690,7 @@ interface Ethernet0/3
 ### Topology:
 
 <p float="center">
-  <img src="images/OSPF-Designated-Router-GH.png" width="1000" /><br>
+  <img src="images/OSFP-Designated-Router-GH.png" width="1000" /><br>
 
  ### Requirements:
  1) Verify the current degsignated rotuer assigned for network
