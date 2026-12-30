@@ -181,6 +181,8 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
   <details>
   <summary><h3> Configurations: </h3></summary>
   </details>
+  
+  [↑ Back to BGP Labs](#bgp-labs)
 
 ## LAB 2: BGP Disable Connected Check
 
@@ -216,6 +218,8 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
   <summary><h3> Configurations: </h3></summary>
   </details>
 
+  [↑ Back to BGP Labs](#bgp-labs)
+
 ## LAB 3: BGP Multihop
 
 ### Topology:
@@ -242,6 +246,8 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
   <details>
   <summary><h3> Configurations: </h3></summary>
   </details>
+
+  [↑ Back to BGP Labs](#bgp-labs)
 
 ## LAB 4: BGP Weight Attribute
 
@@ -270,6 +276,8 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
   </details>
  
  </details>
+
+ [↑ Back to BGP Labs](#bgp-labs)
 
 <details>
 <summary><h3> OSPF </h3></summary>
