@@ -750,29 +750,6 @@ interface Ethernet0/3
 </details>
 
 <details>
- <summary><h3>1) EIGRP Multi-AS</h3></summary>
-
-1) Enable EIGRP globally on all routers
-
-2) Configure router id manually on all routers.
-3) Advertise LAN segments, WAN connected subnets and loopbacks
-4) Enable passive interface for LAN segments and loopbacks
-5) Do not redistribute routes between AS 100 and AS 200
-6) Verify EIGRP neighbor adjacenty and routing tables
-   - show ip eigrp neighbors
-   - show ip route eigrp
-   - show ip route (R4)
-7) Redistribute eigrp (as number) for advertising between EIGRP AS's 
- 
- 
-
- </details>
-
-</details>  
-<details>
-<summary><h3> Lab 1: BGP Route Propagation </h3></summary>
-===================================
-<details>
 <summary><h3> EIGRP </h3></summary>
 
  The aim for this section is to showcase configuration and verification of EIGRP topics.  High level, theoretcial knowledge on the EIGRP routing protocol can be found [here](https://chatgpt.com/s/t_69334e6c6b088191be55726e1324b728). 
@@ -818,6 +795,31 @@ interface Ethernet0/3
  </details>
 
 </details>  
+
+<details>
+ <summary><h3>1) EIGRP Multi-AS</h3></summary>
+
+1) Enable EIGRP globally on all routers
+
+2) Configure router id manually on all routers.
+3) Advertise LAN segments, WAN connected subnets and loopbacks
+4) Enable passive interface for LAN segments and loopbacks
+5) Do not redistribute routes between AS 100 and AS 200
+6) Verify EIGRP neighbor adjacenty and routing tables
+   - show ip eigrp neighbors
+   - show ip route eigrp
+   - show ip route (R4)
+7) Redistribute eigrp (as number) for advertising between EIGRP AS's 
+ 
+ 
+
+ </details>
+
+</details>  
+<details>
+<summary><h3> Lab 1: BGP Route Propagation </h3></summary>
+===================================
+
 
 <details>
  <summary><h3>1) OSPFv2 Multi Area</h3></summary>
