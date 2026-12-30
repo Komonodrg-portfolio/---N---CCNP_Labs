@@ -947,6 +947,8 @@ interface Ethernet0/3
   <summary><h3> Configurations: </h3></summary>
   </details>
 
+ [⬆ Back to EIGRP Lab Index](#eigrp-labs)
+
   ## LAB 2: EIGRP MD5 Authentication
 
 ### Topology:
@@ -968,6 +970,8 @@ interface Ethernet0/3
   <details>
   <summary><h3> Configurations: </h3></summary>
   </details>
+
+  [⬆ Back to EIGRP Lab Index](#eigrp-labs)
 
   ## LAB 3: EIGRP Path Metrics
 
@@ -1005,6 +1009,8 @@ interface Ethernet0/3
   <summary><h3> Configurations: </h3></summary>
   </details>
 
+ [⬆ Back to EIGRP Lab Index](#eigrp-labs)
+ 
  ## LAB 4: EIGRP Variance
 
 ### Topology:
@@ -1042,6 +1048,8 @@ R4: 172.16.1.0/24 = 156416 / 105216 = 1.49 (~2 rounded up)
   <summary><h3> Configurations: </h3></summary>
   </details>
 
+  [⬆ Back to EIGRP Lab Index](#eigrp-labs)
+
   ## LAB 5: EIGRP Stub Routing
 
 ### Topology:
@@ -1065,6 +1073,8 @@ R4: 172.16.1.0/24 = 156416 / 105216 = 1.49 (~2 rounded up)
   <details>
   <summary><h3> Configurations: </h3></summary>
   </details>
+
+  [⬆ Back to EIGRP Lab Index](#eigrp-labs)
 
 
 </details>
