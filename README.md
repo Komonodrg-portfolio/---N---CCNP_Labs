@@ -911,7 +911,6 @@ interface Ethernet0/3
 | `clear ip eigrp 100 neighbors` | Reset neighbor adjacencies for EIGRP AS 100 |
 | `ping 192.168.1.1` | Verify IP connectivity to a destination |
 | `traceroute 192.168.1.1` | Identify the forwarding path to a destination |
-  <details>
    
  ## LAB 1: EIGRP Multi-AS
 
@@ -935,7 +934,8 @@ interface Ethernet0/3
 * Redistribute eigrp (as number) for advertising between EIGRP AS's  
 
 
-<details>
+</details>
+
  <summary><h3>2) Switching Protocols </h3></summary>
   <br> 
 
