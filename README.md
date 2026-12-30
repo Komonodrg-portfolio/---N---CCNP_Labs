@@ -175,7 +175,6 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 
   <details>
   <summary><h3> Verification: </h3></summary>
-
   </details>
 
   <details>
@@ -931,11 +930,20 @@ interface Ethernet0/3
    - show ip route eigrp
    - show ip route (R4)
      
-* Redistribute eigrp (as number) for advertising between EIGRP AS's  
+* Redistribute eigrp (as number) for advertising between EIGRP AS's
+
+  <details>
+  <summary><h3> Verification: </h3></summary>
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
 
 
 </details>
 
+<details>
  <summary><h3>2) Switching Protocols </h3></summary>
   <br> 
 
