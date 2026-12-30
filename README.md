@@ -167,14 +167,13 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
    - show ip route
 
   <details>
-  <summary><h3> Verification </h3></summary>
-
-  Hello
+  <summary><h3> Verification: </h3></summary>
 
   </details>
 
-### Configurations:
-
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
 
 ## LAB 2: BGP Disable Connected Check
 
