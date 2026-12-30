@@ -166,12 +166,12 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
    - show ip bgp
    - show ip route
 
-<details>
-<summary><h3> Verification </h3></summary>
+  <details>
+  <summary><h3> Verification </h3></summary>
 
-### Verification: 
+  Hello
 
-</details>
+  </details>
 
 ### Configurations:
 
