@@ -200,9 +200,14 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
    - show ip bgp
    - show ip route
 
-### Verification: 
+  <details>
+  <summary><h3> Verification: </h3></summary>
 
-### Configurations:
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
 
 ## LAB 3: BGP Multihop
 
@@ -222,9 +227,14 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
    - show ip bgp
    - ping
 
-### Verification: 
+  <details>
+  <summary><h3> Verification: </h3></summary>
 
-### Configurations:
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
 
 ## LAB 4: BGP Weight Attribute
 
@@ -243,9 +253,14 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
    - show ip bgp  
    - show ip bgp 172.16.2.0
 
-### Verification: 
+  <details>
+  <summary><h3> Verification: </h3></summary>
 
-### Configurations:
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
  
  </details>
 
