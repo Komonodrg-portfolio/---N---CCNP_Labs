@@ -752,22 +752,71 @@ interface Ethernet0/3
 <details>
 <summary><h3> EIGRP </h3></summary>
 
- The aim for this section is to showcase configuration and verification of EIGRP topics.  High level, theoretcial knowledge on the EIGRP routing protocol can be found [here](https://chatgpt.com/s/t_69334e6c6b088191be55726e1324b728). 
+ The aim for this section is to showcase configuration and verification of EIGRP topics.  High level, theoretcial knowledge on the EIGRP routing protocol can be found [here](https://chatgpt.com/s/t_6b35279e18b8819196fdd1f807727ab0). 
  <br> 
 
- ### EIGRP Commands:
- 
-| Commands       | Summary                           |
-|------------|--------------------------------------|
-|show ip eigrp neighbors | show EIGRP neighbors and operational status |
-|show ip eigrp neighbors detail | show EIGRP neighbor adjacency details, stub router |
-|clear ip eigrp 1 neighbors | clear (reset) all neighbor adjacencies for AS 1 |
-|show ip eigrp interfaces | show EIGRP active interfaces and performance |
-|show ip eigrp interfaces detail Gi1/0 | show detailed operational status of EIGRP interfaces |
-|show ip eigrp topology | show EIGRP topology table entries, metrics, and states |
-|show ip eigrp topology 10.0.5.0/27 | show EIGRP topology entry details for a specific prefix |
-|show ip eigrp topology all-links | show all paths and non-feasible in EIGRP topology table |
-|show eigrp protocols | show EIGRP global settings, metrics, AD, variance |
+ ### A. EIGRP Configuration Commands:
+
+| Commands | Summary |
+|----------|---------|
+| `router eigrp 100` | Enable EIGRP using autonomous system (AS) 100 |
+| `eigrp router-id 1.1.1.1` | Manually configure the EIGRP router ID |
+| `network 192.168.1.0 0.0.0.255` | Enable EIGRP on interfaces matching the network and wildcard mask |
+| `network 10.1.1.0 0.0.0.3` | Enable EIGRP on interfaces within the specified /30 subnet |
+| `passive-interface GigabitEthernet0/1` | Advertise the connected network without forming neighbor adjacencies |
+| `passive-interface default` | Make all interfaces passive by default |
+| `no passive-interface GigabitEthernet0/0` | Allow EIGRP neighbor adjacencies on the specified interface |
+| `eigrp stub` | Configure the router as an EIGRP stub router |
+| `eigrp stub connected summary` | Advertise connected and summary routes from a stub router |
+| `eigrp stub connected static` | Advertise connected and redistributed static routes from a stub router |
+| `variance 2` | Enable unequal-cost load balancing with a variance multiplier of 2 |
+| `maximum-paths 4` | Set the maximum number of paths used for load balancing |
+| `traffic-share balanced` | Load balance traffic proportionally across eligible paths |
+| `metric weights 0 1 0 1 0 0` | Configure default EIGRP metric K-values |
+| `redistribute static` | Redistribute static routes into EIGRP |
+| `redistribute connected` | Redistribute connected routes into EIGRP |
+| `default-metric 10000 100 255 1 1500` | Configure the default seed metric for redistributed routes |
+| `ip bandwidth-percent eigrp 100 50` | Limit EIGRP to 50% of the configured interface bandwidth |
+| `ip hello-interval eigrp 100 5` | Configure the EIGRP hello interval to 5 seconds |
+| `ip hold-time eigrp 100 15` | Configure the EIGRP hold time to 15 seconds |
+| `ip summary-address eigrp 100 192.168.0.0 255.255.252.0` | Manually summarize routes on an outgoing interface |
+| `ip split-horizon eigrp 100` | Enable EIGRP split horizon on an interface |
+| `no ip split-horizon eigrp 100` | Disable EIGRP split horizon on an interface |
+| `no auto-summary` | Disable automatic classful summarization on older IOS versions |
+| `auto-summary` | Enable automatic classful summarization on older IOS versions |
+
+### B. EIGRP Verification and Troubleshooting Commands:
+
+| Commands | Summary |
+|----------|---------|
+| `show ip eigrp neighbors` | Display EIGRP neighbors and operational status |
+| `show ip eigrp neighbors detail` | Display detailed neighbor information, including uptime, timers and retransmissions |
+| `show ip eigrp topology` | Display the EIGRP topology table, including successors and feasible successors |
+| `show ip eigrp topology all-links` | Display all known EIGRP paths, including non-feasible paths |
+| `show ip eigrp topology 192.168.1.0/24` | Display detailed topology information for a specific network |
+| `show ip eigrp topology active` | Display routes currently undergoing DUAL route computation |
+| `show ip eigrp topology zero-successors` | Display topology entries without an available successor |
+| `show ip eigrp interfaces` | Display interfaces participating in EIGRP |
+| `show ip eigrp interfaces detail` | Display detailed EIGRP interface information, timers and statistics |
+| `show ip eigrp traffic` | Display EIGRP packet transmission and reception statistics |
+| `show ip eigrp events` | Display the EIGRP event log |
+| `show ip protocols` | Verify EIGRP AS numbers, K-values, network statements and passive interfaces |
+| `show ip route eigrp` | Display EIGRP-learned routes in the routing table |
+| `show ip route` | Display the complete IP routing table |
+| `show ip route 192.168.1.0` | Display routing information for a specific destination |
+| `show ip route \| include D` | Filter the routing table for EIGRP routes |
+| `show ip route \| include D EX` | Filter the routing table for external EIGRP routes |
+| `show ip route 0.0.0.0` | Verify the presence of a default route |
+| `show ip interface brief` | Verify interface IP addressing and operational status |
+| `show interfaces GigabitEthernet0/0` | Verify interface bandwidth, delay, errors and packet statistics |
+| `show running-config \| section router eigrp` | Display the EIGRP routing process configuration |
+| `show running-config interface GigabitEthernet0/0` | Display the configuration of a specific interface |
+| `show logging` | Review system logs for EIGRP adjacency changes and errors |
+| `clear ip eigrp neighbors` | Reset all EIGRP neighbor adjacencies |
+| `clear ip eigrp neighbors 10.1.1.2` | Reset a specific EIGRP neighbor adjacency |
+| `clear ip eigrp 100 neighbors` | Reset neighbor adjacencies for EIGRP AS 100 |
+| `ping 192.168.1.1` | Verify IP connectivity to a destination |
+| `traceroute 192.168.1.1` | Identify the forwarding path to a destination |
   <details>
  <summary><h3>1) EIGRP Multi-AS</h3></summary>
 
