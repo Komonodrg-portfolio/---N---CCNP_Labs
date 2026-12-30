@@ -107,6 +107,13 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
  The aim for this section is to showcase configuration and verification of BGP topics.  High level, theoretical knowledge on the BGP routing protocol can be found [here](https://chatgpt.com/s/t_6b3190edcb6c81919586d3fa9feb45b6). 
  <br> 
 
+### BGP Labs
+
+- [LAB 1: BGP Route Propagation](#lab-1-bgp-route-propagation)
+- [LAB 2: BGP Disable Connected Check](#lab-2-bgp-disable-connected-check)
+- [LAB 3: BGP Multihop](#lab-3-bgp-multihop)
+- [LAB 4: BGP Weight Attribute](#lab-4-bgp-weight-attribute)
+
  ### BGP Configuration Commands:
 
 | Commands | Summary |
