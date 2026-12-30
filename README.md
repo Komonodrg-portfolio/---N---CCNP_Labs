@@ -274,10 +274,12 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
   <details>
   <summary><h3> Configurations: </h3></summary>
   </details>
+
+[↑ Back to BGP Labs](#bgp-labs)
  
  </details>
 
- [↑ Back to BGP Labs](#bgp-labs)
+ 
 
 <details>
 <summary><h3> OSPF </h3></summary>
