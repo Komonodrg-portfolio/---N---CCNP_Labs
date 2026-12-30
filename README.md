@@ -285,7 +285,17 @@ Big shout out to the pioneers who shaped my educational yesteryear; from the cou
 <details>
 <summary><h3> OSPF </h3></summary>
 
-The aim for this lab is to showcase configuration and OSPF verification.  Theoretcial knowledge on the OSPF routing protocol can be found [here](https://chatgpt.com/s/t_6b32ab3d972c81919ae1a00ca487170a). 
+The aim for this lab is to showcase configuration and OSPF verification.  Theoretical knowledge on the OSPF routing protocol can be found [here](https://chatgpt.com/s/t_6b32ab3d972c81919ae1a00ca487170a). 
+
+### OSPF Labs
+
+- [LAB 1: OSPF Multi-Area](#lab-1-ospf-multi-area)
+- [LAB 2: OSPF Reference Bandwidth](#lab-2-ospf-reference-bandwidth)
+- [LAB 3: OSPF Route Summarization](#lab-3-ospf-route-summarization)
+- [LAB 4: OSPF Network Type](#lab-4-ospf-network-type)
+- [LAB 5: OSPF Designated Router](#lab-5-ospf-designated-router)
+- [LAB 6: OSPF Area Types](#lab-6-ospf-area-types)
+- [LAB 7: OSPF Virtual Link](#lab-7-virtual-link)
   
 ### OSPF Configuration Commands:
 
@@ -677,8 +687,15 @@ interface Ethernet0/3
     - show ip route (R1)
     - show ip route ospf (R1)
       
- ### Verification:
- ### Configurations:
+  <details>
+  <summary><h3> Verification: </h3></summary>
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
+
+   [↑ Back to OSPF Labs](#ospf-labs)
 
  ## LAB 3: OSPF Route Summarization 
 
@@ -699,8 +716,15 @@ interface Ethernet0/3
     - show ip ospf
     - show ip ospf database (R3)
       
- ### Verification:
- ### Configurations:
+  <details>
+  <summary><h3> Verification: </h3></summary>
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
+
+  [↑ Back to OSPF Labs](#ospf-labs)
 
  ## LAB 4: OSPF Network Type 
 
@@ -720,8 +744,16 @@ interface Ethernet0/3
 
 * OSPF adds a cost of loopback interface (1) to cumulaitve cost metric of route
       
- ### Verification:
- ### Configurations:
+  <details>
+  <summary><h3> Verification: </h3></summary>
+
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
+
+  [↑ Back to OSPF Labs](#ospf-labs)
 
   ## LAB 5: OSPF Designated Router 
 
@@ -741,8 +773,15 @@ interface Ethernet0/3
 
 * Clear ip ospf process to enable new designated router election
       
- ### Verification:
- ### Configurations:
+  <details>
+  <summary><h3> Verification: </h3></summary>
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
+
+  [↑ Back to OSPF Labs](#ospf-labs)
 
  ## LAB 6: OSPF Area Types 
 
@@ -763,9 +802,15 @@ interface Ethernet0/3
  9) Redistribute EIGRP subnets to OSPF routing domain
  10) Verify OSPF adjacencies, area type, and routing tables
       
- ### Verification:
- ### Configurations:
+  <details>
+  <summary><h3> Verification: </h3></summary>
+  </details>
 
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
+
+  [↑ Back to OSPF Labs](#ospf-labs)
  ## LAB 7: Virtual Link 
 
 ### Topology:
@@ -780,9 +825,15 @@ interface Ethernet0/3
     - show ip ospf neighbor
     - show ip route ospf
       
- ### Verification:
- ### Configurations:
- 
+  <details>
+  <summary><h3> Verification: </h3></summary>
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
+
+  [↑ Back to OSPF Labs](#ospf-labs)
  
 </details>
 
