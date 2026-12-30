@@ -847,6 +847,13 @@ interface Ethernet0/3
 
  The aim for this section is to showcase configuration and verification of EIGRP topics.  High level, theoretcial knowledge on the EIGRP routing protocol can be found [here](https://chatgpt.com/s/t_6b35279e18b8819196fdd1f807727ab0). 
  <br> 
+ ### EIGRP Labs
+
+- [LAB 1: EIGRP Multi-AS](#lab-1-eigrp-multi-as)
+- [LAB 2: EIGRP MD5 Authentication](#lab-2-eigrp-md5-authentication)
+- [LAB 3: EIGRP Path Metrics](#lab-3-eigrp-path-metrics)
+- [LAB 4: EIGRP Variance](#lab-4-eigrp-variance)
+- [LAB 5: EIGRP Stub Routing](#lab-5-eigrp-stub-routing)
 
  ### EIGRP Configuration Commands:
 
@@ -1066,7 +1073,7 @@ R4: 172.16.1.0/24 = 156416 / 105216 = 1.49 (~2 rounded up)
  <summary><h3>2) Switching Protocols </h3></summary>
   <br> 
 
-The aim for this lab is to illustrate industry standard Switching practices at CCNP level, troubleshooting, and  verification.  Theoretcial knowledge on Switching can be found [here](https://chatgpt.com/s/t_69038587b53c81918e16455971cea5f5).  Please feel free to dive deeper into topics still a bit uncertain to you.
+The aim for this lab is to illustrate industry standard Switching practices at CCNP level, troubleshooting, and  verification.  Theoretical knowledge on Switching can be found [here](https://chatgpt.com/s/t_69038587b53c81918e16455971cea5f5).  Please feel free to dive deeper into topics still a bit uncertain to you.
 
 ## 🧰  Technologies
 
