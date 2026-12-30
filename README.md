@@ -940,6 +940,125 @@ interface Ethernet0/3
   <summary><h3> Configurations: </h3></summary>
   </details>
 
+  ## LAB 2: EIGRP MD5 Authentication
+
+### Topology:
+
+<p float="center">
+  <img src="images/EIGRP-MD5-Authentication-GH.png" width="1000" /><br>
+
+### Requirements:
+
+1) Configure EIGRP MD5 authentication on all router physical interfaces
+2) Verify EIGRP neighbor adjacency and MD5 authentication on router interfaces
+   - show ip eigrp neighbors
+   - debug eigrp packet
+
+  <details>
+  <summary><h3> Verification: </h3></summary>
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
+
+  ## LAB 3: EIGRP Path Metrics
+
+### Topology:
+
+<p float="center">
+  <img src="images/EIGRP-Path-Metrics-GH.png" width="1000" /><br>
+
+### Requirements:
+
+1) Verify EIGRP forwarding path selection form LAN-6 to LAN-7
+2) Verify EIGRP reverse path selection from LAN-7 to LAN-6
+3) Configure delay metric 100 usec on R2 Fa1/0 for traffic to LAN-7
+4) Configure delay metric 100 usec on RD Fa0/0 for reverse traffic to LAN-6
+5) Configure hello timer as 1 second and hold timer of 3 seconds on all router interfaces
+6) Verify EIGRP forwarding path selection from LAN-6 to LAN-7
+7) Verify EIGRP reverse path selection from LAN-7 to LAN-6
+   - trace 172.16.2.1 (LAN-6)
+   - trace 172.16.1.1 (LAN-7)
+   - show ip route eigrp (R1)
+   - show ip route 172.16.2.0
+   - show ip route eigrp (R4)
+   - show ip route 172.16.1.0
+   - show ip eigrp topology 172.16.2.0/24 (R1)
+   - show ip route 172.16.2.0 (R1)
+   - show ip eigrp topology 172.16.1.0/24 (R4()
+   - trace 172.16.2.1 (LAN-6)
+   - trace 172.16.1.1 (LAN-7)
+
+  <details>
+  <summary><h3> Verification: </h3></summary>
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
+
+ ## LAB 4: EIGRP Variance
+
+### Topology:
+
+<p float="center">
+  <img src="images/EIGRP-Variance-GH.png" width="1000" /><br>
+
+### Requirements:
+
+1) Verify multiple equal cost paths in R1 and R4 routing tables between LAN-6 and LAN-7
+2) Configure delay 300 command on R1 Fa1/0, R3(Fa0/0, Fa1/0), and R4 Fa1/0 unequal cost path
+3) Configure variance 2 command on R1 adn R4 to enable unequal cost load balancing
+4) Configure delay 200 command on R1 Fa0/0, R2 (Fa0/0, Fa1/0), and R4 Fa0/0 unequal cost path
+5) Verify EIGRP path selection is R1 - R2 between LAN-6 and LAN-7
+   - traceroute (R1 / R4)
+   - show ip eigrp topology (R1 / R4)
+   - show ip route eigrp (R1 / R4)
+   - show ip route (R1 / R4)
+   - traceroute (R4 / R1)
+
+* Calculate variance multiplier for R adn R4 based on FD of successor and feasible successor for 172.16.0.1/24 and 172.16.2.0/24 routes.
+
+* Example for Gi ports:
+R2 - Feasible distance (Successor) = 105472
+R3 - Feasible distance (Feasible Successor) = 156672
+
+R1: 172.16.2.0/24 = 156672 / 105472 = 1.49 (~2 rounded up)
+R4: 172.16.1.0/24 = 156416 / 105216 = 1.49 (~2 rounded up)
+
+  <details>
+  <summary><h3> Verification: </h3></summary>
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
+
+  ## LAB 5: EIGRP Stub Routing
+
+### Topology:
+
+<p float="center">
+  <img src="images/EIGRP-Stub-Routing-GH.png" width="1000" /><br>
+
+### Requirements:
+
+1) Configure R1 and R2 as EIGRP stub routers
+2) Verify neighbor adjacency, stub operation, and routing tables
+   - show ip eigrp neighbor detail (DC-1)
+   - show ip protocols (R1)
+   - show ip eigrp neighbor detail (DC-2)
+   - show ip protocols (R2)
+
+  <details>
+  <summary><h3> Verification: </h3></summary>
+  </details>
+
+  <details>
+  <summary><h3> Configurations: </h3></summary>
+  </details>
+
 
 </details>
 
