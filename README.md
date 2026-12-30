@@ -672,6 +672,8 @@ interface Ethernet0/3
 ```
   </details>
 
+ [↑ Back to OSPF Labs](#ospf-labs)
+
 ## LAB 2: OSPF Reference Bandwidth
 
 ### Topology:
